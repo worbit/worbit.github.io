@@ -85,6 +85,7 @@ Researched Nov 2026. `?` = unverified / unknown. OSS = open source (license in b
 
 ### Papers (chronological)
 - [Ricci 1973 – A Constructive Geometry for Computer Graphics](https://doi.org/10.1093/comjnl/16.2.157) – solids as min/max of functions, incl. smooth blends; ancestor of CSG and F-rep
+- [Blinn 1982 - A Generalization of Algebraic Surface Drawing](https://dl.acm.org/doi/10.1145/357306.357310) - visualization of atomic bonds stretching and breaking
 - [Wyvill, McPheeters & Wyvill 1986 – Data Structure for Soft Objects](https://doi.org/10.1007/BF01900346) – blobby fields with compact support + polygonizer
 - [Lorensen & Cline 1987 – Marching Cubes](https://doi.org/10.1145/37402.37422) – the standard field-to-mesh algorithm
 - [Osher & Sethian 1988 – Fronts Propagating with Curvature-Dependent Speed](https://doi.org/10.1016/0021-9991(88)90002-2) – founds the level-set method
@@ -103,7 +104,6 @@ Researched Nov 2026. `?` = unverified / unknown. OSS = open source (license in b
 
 ### Articles & tutorials
 
-- [jim blinn](https://dl.acm.org/doi/10.1145/357306.357310)
 - [jamie wong](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/)
 - [Fundamentals of Computational Engineering: Part 5 — All you need is a few functions](https://jlk.ae/2023/10/16/fundamentals-of-computational-engineering-part-5-all-you-need-is-a-few-functions/)
 - [Geometry for Programmers](https://github.com/akalenuk/geometry-for-programmers-code/tree/main/ch_10)
