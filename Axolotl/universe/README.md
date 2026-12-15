@@ -111,3 +111,17 @@ Researched Nov 2026. `?` = unverified / unknown. OSS = open source (license in b
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/tofsjonas/sortable@3.2.3/sortable.min.css">
 <script src="https://cdn.jsdelivr.net/gh/tofsjonas/sortable@3.2.3/sortable.min.js"></script>
+<style>
+  /* break the table out of the 1012px theme container to full viewport width */
+  .markdown-body table {
+    display: table;
+    position: relative;
+    width: calc(100vw - 2rem);
+    max-width: none;
+    margin-left: calc(50% - 50vw + 1rem);
+    font-size: 12px;
+    line-height: 1.35;
+  }
+  .markdown-body table th,
+  .markdown-body table td { padding: 4px 6px; vertical-align: top; }
+</style>
