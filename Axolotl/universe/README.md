@@ -124,4 +124,16 @@ Researched Nov 2026. `?` = unverified / unknown. OSS = open source (license in b
   }
   .markdown-body table th,
   .markdown-body table td { padding: 4px 6px; vertical-align: top; }
+  .markdown-body table { border-collapse: collapse; }
+  .markdown-body table tr,
+  .markdown-body table tr:nth-child(2n) { background: #fff; border-top: none; }
+  .markdown-body table th,
+  .markdown-body table td {
+    border: none;
+    border-bottom: 1px solid #000;
+  }
+  .markdown-body table thead th {
+    background: #000;
+    color: #fff;
+  }
 </style>
